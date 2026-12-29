@@ -1,6 +1,6 @@
 import streamlit as st
 
-from taires.ui.common import VERSIONS_DIR, get_cached_predictor, load_json
+from trainer.ui.common import VERSIONS_DIR, get_cached_predictor, load_json
 
 st.title("Inference Playground")
 dirs = [d for d in VERSIONS_DIR.iterdir() if (d / "model").is_dir()]

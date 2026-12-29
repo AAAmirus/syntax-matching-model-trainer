@@ -21,7 +21,7 @@ from sklearn.metrics import (
 )
 from transformers import EvalPrediction
 
-from taires.schemas.training import (
+from trainer.schemas.training import (
     CurvePoints,
     CurvesPayload,
     PrecisionRecallPoints,

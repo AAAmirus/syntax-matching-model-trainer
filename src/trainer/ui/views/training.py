@@ -1,11 +1,9 @@
 import streamlit as st
 
-from taires.ml.create_version import create_model_version
-from taires.schemas.training import TrainConfig
-from taires.ui.common import (
+from trainer.ui.common import (
     UPLOAD_DIR,
     VERSIONS_DIR,
-    StreamlitTrainingCallback,
+    create_streamlit_callback,
     search_huggingface_models,
 )
 
@@ -73,11 +71,13 @@ if submitted:
         st.write("### Training Progress")
         st_progress = st.progress(0, text="Initializing pipeline...")
         st_logs = st.empty()
-        st_callback = StreamlitTrainingCallback(st_progress, st_logs)
-
-        ene = st.spinner(f"Training on base model {base_model}...")
-        with ene:
+        
+        with st.spinner(f"Training on base model {base_model}..."):
             try:
+                from trainer.ml.create_version import create_model_version
+                from trainer.schemas.training import TrainConfig
+
+                st_callback = create_streamlit_callback(st_progress, st_logs)
                 cfg = TrainConfig(
                     data_path=data_file,
                     model_name=base_model,

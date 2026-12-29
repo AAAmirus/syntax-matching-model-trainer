@@ -16,13 +16,13 @@ from transformers import (
     TrainingArguments,
 )
 
-from taires.ml.dataset import PairDataset
-from taires.schemas.training import (
+from trainer.ml.dataset import PairDataset
+from trainer.schemas.training import (
     TrainConfig,
     TrainingHistoryPayload,
     TrainingTelemetry,
 )
-from taires.utils.metrics import build_telemetry_payload, compute_metrics
+from trainer.utils.metrics import build_telemetry_payload, compute_metrics
 
 logger = logging.getLogger(__name__)
 

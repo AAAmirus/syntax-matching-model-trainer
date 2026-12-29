@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="tAIres Studio",
+    page_title="trainer Studio",
     layout="wide",
 )
 

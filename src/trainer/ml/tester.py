@@ -5,8 +5,8 @@ import pandas as pd
 import torch
 import torch.nn.functional as F
 
-from taires.ml.inference import TirePredictor
-from taires.schemas.training import AutomatedTestsReport, TestSampleResult
+from trainer.ml.inference import TirePredictor
+from trainer.schemas.training import AutomatedTestsReport, TestSampleResult
 
 logger = logging.getLogger(__name__)
 

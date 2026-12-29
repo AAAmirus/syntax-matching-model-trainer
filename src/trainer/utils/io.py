@@ -2,7 +2,7 @@ import json
 import logging
 from pathlib import Path
 
-from taires.schemas.training import TrainingTelemetry
+from trainer.schemas.training import TrainingTelemetry
 
 logger = logging.getLogger(__name__)
 

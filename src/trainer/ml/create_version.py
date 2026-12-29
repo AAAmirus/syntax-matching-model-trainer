@@ -4,10 +4,10 @@ import logging
 import shutil
 from pathlib import Path
 
-from taires.ml.tester import run_automated_tests
-from taires.ml.train import train
-from taires.schemas.training import ModelVersionMetadata, TrainConfig
-from taires.utils.io import save_telemetry_json
+from trainer.ml.tester import run_automated_tests
+from trainer.ml.train import train
+from trainer.schemas.training import ModelVersionMetadata, TrainConfig
+from trainer.utils.io import save_telemetry_json
 
 logger = logging.getLogger(__name__)
 
